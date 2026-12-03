@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+/memory.json
+
+__pycache__/
+*.py[cod]
+.venv/
+
+node_modules/
+/frontend/dist/
+/frontend/.vite/
